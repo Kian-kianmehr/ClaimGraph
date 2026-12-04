@@ -1,52 +1,56 @@
 # ClaimGraph
 
-**Evidence-first claim analysis for Persian-language news and information.**
+**پژوهش و بررسی ادعاها بر پایه شواهد، برای فضای فارسی‌زبان**
 
-ClaimGraph explores how claims can be analyzed through traceable evidence, source relationships, and transparent uncertainty—not just a black-box verdict.
+ClaimGraph بستری برای بررسی ادعاها، دنبال‌کردن منابع و دیدن ارتباط میان شواهد است؛ نه صدور حکم قطعی و مبهم توسط یک جعبه سیاه.
 
-## Current status
+## وضعیت فعلی
 
-The repository currently contains a responsive frontend prototype. Claim cards, statistics, and analysis states are sample data and **are not real fact-check results**.
+این مخزن شامل یک نمونه اولیه رابط کاربری فارسی و واکنش‌گراست. کارت‌های ادعا، آمار و رادار روزانه داده‌های نمایشی‌اند و **نتیجه واقعی راستی‌آزمایی یا آمار زنده نیستند**.
 
-## Frontend
+## رابط کاربری
 
 - React + TypeScript + Vite
-- Responsive dark research dashboard
-- Claim input and demo research feed
-- Status filters and evidence-strength indicators
-- Planned support for Persian / RTL content
+- رابط فارسی و راست‌چین (RTL)
+- داشبورد واکنش‌گرا با فونت فارسی‌پسند و پالت رنگی پژوهشی
+- فرم ورود ادعا و جریان نمونه تحلیل
+- فیلتر وضعیت شواهد و شاخص قدرت شواهد
+- رادار روزانه: ادعای پربازنشر و ادعای پرجست‌وجو
+- برچسب‌گذاری روشن داده‌های نمایشی
 
-## Run locally
+## اجرا در محیط محلی
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build for production:
+ساخت نسخه نهایی:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Roadmap
+## نقشه راه
 
-1. Frontend prototype and interaction design
-2. Django REST API and claim/source data models
-3. Evidence retrieval and citation tracking
-4. Persian claim extraction and semantic search
-5. Evidence graph and explainable analysis
-6. Deep-learning components and evaluation datasets
+1. نمونه اولیه رابط کاربری فارسی
+2. API مبتنی بر Django و مدل‌های داده ادعا و منبع
+3. بازیابی شواهد و پیگیری ارجاعات
+4. استخراج ادعاهای فارسی و جست‌وجوی معنایی
+5. شبکه شواهد و تحلیل توضیح‌پذیر
+6. اتصال داده‌های روند جست‌وجو و انتشار از منابع معتبر و مجاز
+7. مؤلفه‌های یادگیری عمیق و ارزیابی با مجموعه‌داده‌های پژوهشی
 
-## Principles
+## اصول پروژه
 
-- Every conclusion should link to inspectable evidence.
-- Sources and claims must be represented separately.
-- Uncertainty should be visible; unsupported claims are not automatically false.
-- Model-generated analysis must not be presented as verified fact.
-- Human review and transparent provenance are first-class features.
+- هر نتیجه باید به شواهد قابل بررسی متصل باشد.
+- منبع و ادعا دو موجودیت جدا هستند.
+- نامشخص‌بودن به معنی نادرست‌بودن نیست؛ عدم قطعیت باید دیده شود.
+- تحلیل مدل نباید به‌عنوان حقیقت تأییدشده نمایش داده شود.
+- داده‌های انتشار و جست‌وجو باید منبع، بازه زمانی و روش اندازه‌گیری مشخص داشته باشند.
+- بررسی انسانی و شفافیت منابع بخش اصلی سامانه‌اند.
 
-## License
+## مجوز
 
 MIT
